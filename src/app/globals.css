@@ -16,15 +16,25 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 22px 60px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.295);
   backdrop-filter: blur(10px);
 }
 
+.logo-box {
+  display: flex;
+  align-items: center;
+}
+
 .logo {
-  font-size: 28px;
-  font-weight: bold;
-  text-decoration: none;
-  color: #38bdf8;
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  transform: rotate(8deg) scale(1.08);
 }
 
 .nav-links a {
@@ -81,10 +91,10 @@ body {
 .page-box {
   max-width: 700px;
   margin: auto;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
   padding: 40px;
   border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
 .page-box h1 {
@@ -118,7 +128,7 @@ body {
 /* Blog */
 .blog-card {
   padding: 18px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
   margin-bottom: 15px;
   border-radius: 10px;
   transition: 0.3s;
@@ -138,7 +148,7 @@ body {
 .footer {
   text-align: center;
   padding: 20px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
   position: fixed;
   bottom: 0;
   width: 100%;

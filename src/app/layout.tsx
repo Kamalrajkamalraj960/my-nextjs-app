@@ -3,7 +3,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 export const metadata = {
-  title: "My Next.js Project",
+  title: "Next.js Assignment",
   description: "Modern Next.js Assignment",
 };
 

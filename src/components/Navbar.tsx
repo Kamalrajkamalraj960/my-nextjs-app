@@ -11,14 +11,24 @@ export default function Navbar() {
 
     return (
         <nav className="navbar">
-            <Link href="/" className={active("/")}><h1 className="logo">NextMaster</h1></Link>
 
+            {/* Logo */}
+            <Link href="/" className="logo-box">
+                <img
+                    src="https://static.vecteezy.com/system/resources/previews/010/332/153/non_2x/code-flat-color-outline-icon-free-png.png"
+                    alt="Logo"
+                    className="logo"
+                />
+            </Link>
+
+            {/* Links */}
             <div className="nav-links">
                 <Link href="/" className={active("/")}>Home</Link>
                 <Link href="/about" className={active("/about")}>About</Link>
                 <Link href="/contact" className={active("/contact")}>Contact</Link>
                 <Link href="/blog" className={active("/blog")}>Blog</Link>
             </div>
+
         </nav>
     );
 }
