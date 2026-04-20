@@ -27,6 +27,7 @@ export default function Navbar() {
                 <Link href="/about" className={active("/about")}>About</Link>
                 <Link href="/contact" className={active("/contact")}>Contact</Link>
                 <Link href="/blog" className={active("/blog")}>Blog</Link>
+                <Link href="/dashboard" className={active("/dashboard")}>Dashboard</Link>
             </div>
 
         </nav>
